@@ -42,9 +42,6 @@ Welcome to my GitHub profile! I'm a passionate computer science student dedicate
 
 <!-- Certification Badges -->
 <div align="center">
-  <img src="https://img.shields.io/badge/JavaScript%20Expert-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript Expert">
-  <img src="https://img.shields.io/badge/Full%20Stack-Developer-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Full Stack Developer">
-  <img src="https://img.shields.io/badge/React-Proficient-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Proficient">
   <img src="https://img.shields.io/badge/Python-Advanced-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Advanced">
   <img src="https://img.shields.io/badge/Problem%20Solver-Expert-FF6B6B?style=for-the-badge&logo=github&logoColor=white" alt="Problem Solver">
 </div>
