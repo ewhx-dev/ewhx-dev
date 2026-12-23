@@ -11,7 +11,6 @@ Welcome to my GitHub profile! I'm a passionate computer science student dedicate
 - 🎓 **Computer Science Student** - always learning new things in tech
 - 💻 **Self-taught Programmer** - love building projects and solving problems
 - 🚀 Interested in **full-stack development** and creating cool applications
-- 🌱 Constantly exploring new technologies and best practices
 - 🤝 Open to collaborations and learning from other developers
 - ☕ Coffee enthusiast and forever debugging code
 
