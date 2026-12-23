@@ -1,6 +1,6 @@
 # Hi there, I'm Nicho 👋
 
-**Computer Science Student | Multi-Language Programmer**
+**Computer Science Student**
 
 Welcome to my GitHub profile! I'm a passionate computer science student dedicated to mastering multiple programming languages and building innovative software solutions. Constantly learning and growing my skills in the tech world.
 
