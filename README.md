@@ -53,12 +53,6 @@ Coming soon! Check back for updates on my latest projects.
 
 ---
 
-## 📝 My Sites
-
-- [Portfolio](https://www.nichosportfolio.tech) - Explore my work
-
----
-
 ## 📊 Profile Statistics
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ewhx-dev&color=blue)
