@@ -79,9 +79,9 @@ A selection of things I've worked on.
 <tr>
 <td width="50%" valign="top">
 
-**OSINT-CLI**
+**Lua-Strukt**
 
-<a href="https://github.com/ewhx-dev/OSINT-CLI">View repository ↗</a>
+<a href="https://github.com/ewhx-dev/lua-strukt">View repository ↗</a>
 
 </td>
 <td width="50%" valign="top">
